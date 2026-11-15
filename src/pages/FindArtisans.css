@@ -1,0 +1,270 @@
+.find-artisan-page {
+min-height: 80vh;
+background-color: #F7F4FA;
+padding: 70px 6%;
+}
+
+.search-section {
+max-width: 1000px;
+margin: 0 auto;
+text-align: center;
+}
+
+.search-section h1 {
+font-size: 36px;
+margin-bottom: 15px;
+font-family: Arial;
+color: #686273 ;
+}
+
+.search-section p{
+font-size: 16px;
+margin-bottom: 35px;
+color: #686273;
+font-family: Arial;
+}
+
+.artisan-search{
+display: flex;
+flex-direction: row;
+background-color: white;
+gap: 10px;
+border-radius: 15px;
+border: 1px solid white;
+padding: 10px;
+justify-content: center;
+align-items: center;
+}
+
+.artisan-search input,
+.artisan-search select{
+padding: 5px;
+border-radius: 10px;
+width: 50%;
+color: #686273;
+background-color: #F7F4FA;
+border: 1px solid white;
+}
+
+.artisan-search button {
+padding: 14px 25px;
+border: none;
+border-radius: 8px;
+border-color: black;
+font-size: 15px;
+cursor: pointer;
+transition: 0.3s ease;
+background-color: #686273;
+}
+
+.artisan-search button a{
+    color: black;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.artisan-search button:hover {
+    background-color: #34313D;
+    transform: translateY(-3px);
+}
+
+.filter-section {
+max-width: 1000px;
+margin: 35px auto;
+padding: 18px;
+background-color: #FFFFFF;
+border-radius: 12px;
+display: flex;
+align-items: center;
+gap: 20px;
+box-shadow: 0.4px 15px rgba(52, 49, 61, 0.06);
+}
+
+.filter-heading h3 {
+color: #686273;
+font-size: 15px;
+margin: 0;
+}
+
+.filter-options {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;
+}
+
+.filter-options select {
+padding: 11px 14px;
+border: 1px solid #D8D1E8;
+border-radius: 25px;
+background-color: #F7F4FA;
+color: #34313D;
+cursor: pointer;
+width: 100%;
+}
+
+.verified-filter {
+    display: flex;
+    align-items: center;
+gap: 5px;
+color: #686273;
+font-size: 14px;
+cursor: pointer;
+}
+
+.verified-filter label  input {
+    color: #686273;
+}
+
+.results-section {
+max-width: 1000px;
+margin: 35px auto;
+}
+
+.results-heading {
+display: flex;
+align-items: center;
+gap: 8px;
+margin-bottom: 18px;
+}
+
+.results-heading h2 {
+color: #34313D;
+font-size: 23px;
+margin: 0;
+}
+
+.results-heading span {
+color: #686273;
+font-size: 14px;
+margin-top: 0;
+}
+
+.artisan-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
+}
+
+.artisan-card {
+background-color: #FFFFFF;
+padding: 18px;
+border-radius: 12px;
+box-shadow: 0.4px 15px rgba(52, 49, 61, 0.07);
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.artisan-avatar {
+width: 100%;
+height: 150px;
+border-radius: 10px;
+background-color: #E9E2F2;
+color: #7952B8;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 38px;
+font-weight: bold;
+}
+
+.artisan-name-row h3 {
+color: #34313D;
+font-size: 16px;
+margin: 0;
+}
+
+.verified-badge {
+background-color: #D7F5DF;
+color: #176B35;
+padding: 5px 9px;
+border-radius: 15px;
+font-size: 11px;
+font-weight: bold;
+}
+
+.artisan-skill {
+color: #7952B8;
+margin: 8px 0;
+}
+
+.artisan-rating,
+.artisan-location {
+color: #34313D;
+font-size: 13px;
+margin: 8px 0;
+}
+
+.artisan-price {
+color: #34313D;
+font-weight: bold;
+text-align: right;
+margin: 12px 0;
+}
+
+.book-button {
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 8px;
+background-color: #7952B8;
+color: #FFFFFF;
+font-size: 14px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.book-button:hover {
+    background-color: #6840A5;
+}
+
+
+/*Responsive design*/
+  
+@media (max-width:650px) {
+
+.search-section h1 {
+font-size: 27px;
+}
+
+.artisan-search {
+flex-direction: column;
+align-items: stretch;
+}
+
+.artisan-search input,
+.artisan-search select,
+.artisan-search button {
+width: 100%;
+box-sizing: border-box;
+}
+
+.filter-section{
+align-items: flex-start;
+flex-direction: column;
+}
+
+.filter-options {
+    width: 100%;
+}
+
+.filter-options select {
+    width: 100%;
+}
+
+.artisan-grid {
+    grid-template-columns: 1fr;
+}
+
+}
+
+@media (max-width: 800px) {
+.artisan-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+
+
+
