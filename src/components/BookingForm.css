@@ -1,0 +1,94 @@
+.booking-section {
+width: 100%;
+padding: 50px 20px;
+background-color: #F7F4FA;
+color: #34313D;
+}
+
+.booking-container {
+max-width: 550px;
+margin: 0 auto;
+padding: 30px;
+background-color: #FFFFFF;
+border-radius: 15px;
+box-sizing: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.booking-container h2 {
+text-align: center;
+margin-bottom: 10px;
+}
+
+.booking-container p {
+text-align: center;
+color: #686273;
+margin-bottom: 25px;
+}
+
+.booking-container form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.booking-container label {
+font-weight: 600;
+margin-top: 8px;
+}
+
+.booking-container input,
+.booking-container textarea {
+width: 100%;
+padding: 13px;
+border: 1px solid #D8D1E3;
+border-radius: 8px;
+font: inherit;
+box-sizing: border-box;
+}
+
+.booking-container textarea {
+min-height: 110px;
+resize: vertical;
+}
+
+.booking-container button {
+padding: 14px;
+margin-top: 15px;
+border: none;
+border-radius: 8px;
+background-color: #7952B8;
+color: white;
+font-size: 15px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.booking-container button:hover {
+    background-color: #6840A5;
+}
+
+.booking-success {
+padding: 20px;
+background-color: #E9F8ED;
+border-radius: 10px;
+text-align: center;
+}
+
+.booking-success h3 {
+    color: #176B35;
+}
+
+@media (max-width: 600px) {
+    
+.booking-container {
+    padding: 20px;
+}
+
+}
+
+
+
+
+
+
+
