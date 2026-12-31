@@ -23,23 +23,28 @@ const Home = () => {
                     <h2>Find skilled, verified artisans near you</h2>
                     <p>Connect with skilled plumbers, electricians, carpenters and more in your area.Quality work , trusted professionals</p>
                 
-                <div className="search-box">
+                {/* <div className="search-box">
                     <div className="search-input-box">
                     <MdSearch className='search-icon'/>
-                    <input placeholder='Search for a service (e.g plumber)'/>
+                    <input placeholder='Search for a service (e.g plumber)'/> */}
 
-                    <div className='location-box'>
-                        <MdLocationOn className='location-icon'/> All locations
+                    <div className='search-box'>
+                        <div className='search-input-box'>
+                            <MdSearch className='search-icon' />
+                            <input placeholder='Search for a service (e.g. plumber)' />
+                            <div className='location-box'>
+                                <MdLocationOn className='location-icon' /> All locations
+                            </div>
+                        </div>
+                        <button>Search</button>
                     </div>
-                    </div>
-                    <button>Search</button>
-                </div>
                 </div>
                 <div className='hero-image'>
-                <img src= {HeroImg} alt='Artisan' className='hero-img' />
+                    <img src={HeroImg} alt='Artisan' className='hero-img' />
                 </div>
-
             </section>
+
+            
             <section className="categories">
                 <h2>Browse by Categories</h2>
                 <div className='category-grid'>
@@ -57,5 +62,4 @@ const Home = () => {
         </div>
     )
 }
-
-export default Home
+export default Home;
