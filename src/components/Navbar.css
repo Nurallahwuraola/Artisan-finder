@@ -1,0 +1,137 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: white;
+}
+.nav-menu{
+    margin-left: auto;
+}
+.nav-links{
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0%;
+    padding: 0%;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #34313d;
+    font-weight: 500;
+}
+.logo span{
+    color: #9b8ac4;
+}
+.nav-buttons{
+    display: flex;
+    white-space: nowrap;
+    gap: 15px;
+    align-items: center;
+    margin-left: 32px;
+}
+.login-button{
+    border: 1px solid #9b8ac4;
+    display: inline-flex;
+    padding: 10px 22px;
+    border-radius: 8px;
+    color: #34313d;
+    text-decoration: none;
+    font-weight: 500;
+}
+.signup-button{
+    display: inline-flex;
+    background: #9b8ac4;
+    color: white;
+    border: 1px solid #9b8ac4;
+    border-radius: 8px;
+    padding: 10px 22px;
+    text-decoration: none;
+}
+.hamburger{
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 4px;
+}
+.bar{
+    width: 22px;
+    height: 3px;
+    background: #34313d;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+@keyframes dropBounce {
+    0% {
+        transform: translateY(-24px);
+        opacity: 0;
+    }
+    60% {
+        transform: translateY(6px);
+        opacity: 1;
+    }
+    80% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+@media (max-width: 900px) {
+    .navbar{
+        flex-wrap: wrap;
+        padding: 16px;
+        gap: 6px;
+    }
+    .logo{
+        font-size: 20px;
+    }
+    .hamburger{
+        display: flex;
+    }
+    .nav-buttons{
+        margin-left: auto;
+        gap: 8px;
+    }
+    .login-button,
+    .signup-button{
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+    .nav-menu{
+        display: none;
+        order: 4;
+        width: calc(100% + 32px);
+        margin: 10px -16px -16px -16px;
+    }
+    .nav-menu.open{
+        display: block;
+        background: #9b8ac4;
+        animation: dropBounce 0.45s ease;
+    }
+    .nav-links{
+        flex-direction: column;
+        gap: 0;
+    }
+    .nav-links li{
+        border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    }
+    .nav-links a{
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px;
+    }
+    .hamburger.open .bar:nth-child(1){
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.open .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.open .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
