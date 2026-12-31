@@ -46,7 +46,9 @@ export default function Auth({ users, register, login, openAdmin }) {
         <button className="btn btn-primary">{mode === 'login' ? 'Log in' : 'Create account'}</button>
       </form>
       <p className="app-note">Try: customer 0004, artisan 0001</p>
-      <AdminLogin openAdmin={openAdmin} />
+      <p className="app-note">Admin: 0000</p>
+      <p className="app-note">Note: Admin login is for administrators only.</p>
+      <AdminLogin openAdmin={openAdmin} /> 
     </section>
   )
 }
