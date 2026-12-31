@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import './Home.css'
 import { MdLocationOn ,MdSearch} from 'react-icons/md'
 import HeroImg from '../assets/hero.jpg'
+import AdminLogin from './AdminLogin.jsx'
 const Home = () => {
     return (
         <div className='home'>
@@ -45,6 +46,7 @@ const Home = () => {
                 </div>
 
             </section>
+            <section><AdminLogin openAdmin={openAdmin} /></section>
         </div>
     )
 }
