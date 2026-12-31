@@ -4,6 +4,7 @@ import './Home.css'
 import { MdLocationOn ,MdSearch} from 'react-icons/md'
 import HeroImg from '../assets/hero.jpg'
 import AdminLogin from './AdminLogin.jsx'
+
 const Home = () => {
     return (
         <div className='home'>
@@ -44,11 +45,15 @@ const Home = () => {
                 <div className='hero-image'>
                 <img src= {HeroImg} alt='Artisan' className='hero-img' />
                 </div>
-
-            </section>
-            <section><AdminLogin openAdmin={openAdmin} /></section>
+ </section>
         </div>
     )
 }
 
-export default Home
+export default function Home({openAdmin}) {
+    return (
+        <section className='admin-login-section'>
+            <AdminLogin openAdmin={openAdmin} />
+        </section>
+    )
+}
