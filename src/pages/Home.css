@@ -5,58 +5,24 @@
     font-family: Arial, Helvetica, sans-serif;
     background: #f7f4fa;
     color: #34313d;
-    min-height: 100vh;
+    min-height: auto;
+    
 }
-.navbar{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
-    background: white;
-}
-.nav-links{
-   display: flex;
-   gap: 28px;
-   list-style: none;
-}
-.nav-links a {
-     text-decoration: none;
-    color: #34313d;
-    font-weight: 500;
-}
-.logo span{
-    color: #9bbac4;
-}
-.nav-buttons{
-    display: flex;
-    white-space: nowrap;
-    gap: 15px;
-    align-items: center;
-}
-.login-button{
-    border: 1px solid #9b8ac4;
-    display: inline-flex;
-    padding: 10px 22px;
-    border-radius: 8px;
-color: #34313d;
-text-decoration: none;
-font-weight: 500;
-}
-.signup-button{
-    display: inline-flex;
-    background: #9b8ac4;
-    color: white;
-    border: 1px solid #9b8ac4;
-    border-radius: 8px;
-    padding: 10px 22px;
-    text-decoration: none;
-}
+
 .hero-section{
     display: flex;
     justify-content:space-between;
     align-items: center;
 padding: 70px 60px;
 gap: 50px;
+}
+.hero-badge {
+    display: inline-block;
+    background: #9b8ac4;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 13px;
 }
 .hero-text{
     flex: 1.1;
@@ -82,6 +48,7 @@ gap: 50px;
 }
 .search-input-box{
     display: flex;
+    min-width: 0;
     align-items: center;
     flex: 1;
     background: white;
@@ -91,6 +58,7 @@ gap: 50px;
 }
 .search-box input{
     flex: 1;
+    min-width: 0;
     border: none;
     align-items: center;
     padding:10px;
@@ -105,11 +73,13 @@ gap: 50px;
     padding-left: 16px;
 }
 .search-box button{
+
     background: #9b8ac4;
     color: white;
     border: none;
     border-radius: 50px;
     padding: 16px 32px;
+    flex-shrink: 0;
     cursor: pointer;
 }
 .hero-image{
@@ -124,9 +94,9 @@ gap: 50px;
     position: absolute;
 height: 480px;
     width: 480px;
-    border-radius: 50%;
+    border-radius: 62% 38% 46% 54% / 60% 45% 55% 40% ;
     background-color: #e6e0ff;
-    border-radius: 50%;
+    
 }
 
 .hero-img{
@@ -136,4 +106,131 @@ z-index: 1;
     max-width: 560px;
     height: auto;
     display: block;
+}
+.categories{
+    padding: 40px 60px;
+}
+.categories h2{
+    margin-bottom: 20px;
+}
+.category-grid{
+display: grid;
+grid-template-columns: repeat(6,1fr);
+justify-content: center;
+align-items: center;
+gap: 16px;
+}
+.first-img{
+    background: white;
+    border-radius: 12px;
+    padding: 20px 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+}
+.first-img img{
+    margin: auto;
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+}
+.first-img p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+@media (max-width:768px) {
+    .hero-text h1{
+        font-size: 34px;
+    }
+    .hero-section{
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+    .hero-image::before{
+        width: 300px;
+        height: 300px;
+    }
+    .hero-image{
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .hero-img{
+        max-width: 100px;
+        height: auto;
+    }
+    .search-box{
+        flex-direction: column;
+        width: 100%;
+    }
+    .search-input-box{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .search-box input{
+        min-width: 0;
+    }
+    .search-box button{
+        width: 100%;
+        padding: 14px;
+    }
+
+}
+
+/*  RESPONSIVENESS */
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: hidden; max-width: 100%; }
+img { max-width: 100%; }
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column   ;
+    padding: 30px 20px ;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-text, .hero-image { width: 100% ; max-width: 100% ; }
+  .hero h1 { font-size: 36px ; }
+
+  .search-box { flex-direction: column ; width: 100% ; }
+  .search-input-box { width: 100% ; }
+  .search-box input { min-width: 0 ; }
+  .search-box button { width: 100% ; padding: 14px ; }
+
+  .hero-image {
+    position: relative;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-image::before {
+    width: 3 80px ; height: 380px ;
+    top: 50% ; left: 50% ;
+    transform: translate(-50%, -50%) ;
+  }
+  .hero-img { width: 440px ; height: auto ; position: relative; z-index: 1; 
+max-width: none;
+}
+.categories h2{
+    margin-bottom: 27px;
+}
+  /* categories: try all common names */
+   .category-grid  {
+    display: grid ;
+    grid-template-columns: repeat(3, 1fr) ;
+    gap: 12px ;
+    width: 100% ;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 30px ; }
+   .category-grid {
+    grid-template-columns: repeat(2, 1fr) ;
+  }
 }
