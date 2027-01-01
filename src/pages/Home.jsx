@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import './Home.css'
 import { MdLocationOn ,MdSearch} from 'react-icons/md'
 import HeroImg from '../assets/hero.jpg'
-import AdminLogin from './AdminLogin.jsx'
+import AdminLogin from './Admin-Login.jsx'
 
 
 export default function Home({ openAdmin }) {

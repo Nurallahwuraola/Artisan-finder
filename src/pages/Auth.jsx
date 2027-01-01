@@ -1,8 +1,7 @@
 import { useState } from 'react'
-import AdminLogin from './AdminLogin.jsx'
 
-export default function Auth({ users, register, login, openAdmin }) {
-  const [mode, setMode] = useState('login')
+export default function Auth({ users, register, login, initialMode = 'login' }) {
+  const [mode, setMode] = useState(initialMode)
   const [role, setRole] = useState('customer')
   const [error, setError] = useState('')
 
@@ -38,7 +37,7 @@ export default function Auth({ users, register, login, openAdmin }) {
         <input className="input" name="phone" type="tel" placeholder="Phone number" required />
         {mode === 'signup' && role === 'artisan' && <>
           <input className="input" name="service" placeholder="Service, e.g. Tailor" required />
-          <input className="input" name="area" placeholder="Area in Nigerias" required />
+          <input className="input" name="area" placeholder="Area in Osogbo" required />
           <input className="input" name="price" type="number" min="0" placeholder="Starting price (₦)" required />
           <textarea className="input" name="bio" placeholder="About your work" required />
         </>}
@@ -46,9 +45,6 @@ export default function Auth({ users, register, login, openAdmin }) {
         <button className="btn btn-primary">{mode === 'login' ? 'Log in' : 'Create account'}</button>
       </form>
       <p className="app-note">Try: customer 0004, artisan 0001</p>
-      <p className="app-note">Admin: 0000</p>
-      <p className="app-note">Note: Admin login is for administrators only.</p>
-      <AdminLogin openAdmin={openAdmin} /> 
     </section>
   )
 }
