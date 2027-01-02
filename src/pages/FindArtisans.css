@@ -213,6 +213,9 @@ color: #FFFFFF;
 font-size: 14px;
 font-weight: bold;
 cursor: pointer;
+display: inline-block;
+text-decoration: none;
+text-align: center;
 }
 
 .book-button:hover {

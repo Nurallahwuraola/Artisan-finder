@@ -1,7 +1,15 @@
 import React, { useState } from "react";
+import { useParams } from "react-router-dom";
+import { artisans } from "../data/artisans";
 import "./BookingForm.css";
 
 function BookingForm() {
+const { id } = useParams();
+
+const artisan = artisans.find(
+    (item) => item.id === Number(id)
+);
+
 const [name, setName] = useState("");
 const [date, setDate] = useState("");
 const [message, setMessage] = useState("");
@@ -20,6 +28,15 @@ return (
 <div className="booking-container">
 
 <h2>Book This Artisan</h2>
+
+{artisan && (
+<p>
+Booking with: <strong>{artisan.name}</strong>
+<br /> 
+Service: {artisan.skill}
+</p>
+)}
+
 <p>Fill in your details to request a service.</p>
 
 {submitted ? (
